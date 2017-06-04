@@ -1,0 +1,1 @@
+Üdvözlöm a Telepítési Script-ek Wiki-jében!
