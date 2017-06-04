@@ -1,2 +1,2 @@
 Üdvözlöm a Telepítési Script-ek Wikiben!
-Kattintson arra a szoftverre, amit telepíteni szeretne! Ha szeretne kérni egy szoftvert, akkor az "Issues" lapon kérés címkével vagy ha Ön már elkészítette, akkor a "Pull requests" lapon küldheti be.
+Ha szeretne kérni egy szoftvert, akkor az "Issues" lapon kérés címkével vagy ha Ön már elkészítette, akkor a "Pull requests" lapon küldheti be.
