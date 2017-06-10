@@ -1,4 +1,7 @@
  - Nyisson meg egy terminált!
- - Ha még nincs winizsol mappa a home mappájában, akkor írja be ezt a parancsot: `cd ~ && mkdir winizsol && cd winizsol && wget -O TSPE https://raw.githubusercontent.com/Winizsol/telepitesi-scriptek/master/tspe.sh && bash TSPE`. Ha már van, akkor írja be ezt a parancsot: `cd ~/winizsol && bash TSPE`
+ - cURL:
+   - Ha még nincs winizsol mappa a home mappájában, akkor írja be ezt a parancsot: `cd ~ && mkdir winizsol && cd winizsol && curl -o TSPE -L https://raw.githubusercontent.com/Winizsol/telepitesi-scriptek/master/tspe_curl.sh && bash TSPE`. Ha már van, akkor írja be ezt a parancsot: `cd ~/winizsol && bash TSPE`
+ - WGET:
+   - Ha még nincs winizsol mappa a home mappájában, akkor írja be ezt a parancsot: `cd ~ && mkdir winizsol && cd winizsol && wget -O TSPE https://raw.githubusercontent.com/Winizsol/telepitesi-scriptek/master/tspe_wget.sh && bash TSPE`. Ha már van, akkor írja be ezt a parancsot: `cd ~/winizsol && bash TSPE`
  - Nyissa meg [ezt](https://github.com/Winizsol/telepitesi-scriptek/blob/master/SZOFTVEREK.md) az oldalt, keresse meg a telepítendő szoftver betűjelét.
  - Írja be a betűjelet az előbb nyitott terminálablakba és kövesse az instrukciókat!
